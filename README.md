@@ -395,6 +395,7 @@
 | [0169-majority-element](https://github.com/Sahil162005/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sahil162005/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sahil162005/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Sahil162005/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sahil162005/DSA/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sahil162005/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Sahil162005/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -433,6 +434,7 @@
 | [0125-valid-palindrome](https://github.com/Sahil162005/DSA/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Sahil162005/DSA/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/Sahil162005/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/Sahil162005/DSA/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/Sahil162005/DSA/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/Sahil162005/DSA/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/Sahil162005/DSA/tree/master/0402-remove-k-digits) |
@@ -463,6 +465,7 @@
 | [0169-majority-element](https://github.com/Sahil162005/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sahil162005/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sahil162005/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Sahil162005/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sahil162005/DSA/tree/master/0268-missing-number) |
 | [0368-largest-divisible-subset](https://github.com/Sahil162005/DSA/tree/master/0368-largest-divisible-subset) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Sahil162005/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
