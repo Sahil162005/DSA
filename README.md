@@ -251,6 +251,7 @@
 | [0042-trapping-rain-water](https://github.com/Sahil162005/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Sahil162005/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Sahil162005/DSA/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Sahil162005/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Sahil162005/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Sahil162005/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Sahil162005/DSA/tree/master/0189-rotate-array) |
@@ -429,6 +430,7 @@
 | [0076-minimum-window-substring](https://github.com/Sahil162005/DSA/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Sahil162005/DSA/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/Sahil162005/DSA/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/Sahil162005/DSA/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Sahil162005/DSA/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/Sahil162005/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0282-expression-add-operators](https://github.com/Sahil162005/DSA/tree/master/0282-expression-add-operators) |
