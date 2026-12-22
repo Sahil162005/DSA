@@ -1,19 +1,19 @@
 class Solution {
 public:
-    int maxArea(vector<int>& nums) {
-        int maxi=0;
-        int j=nums.size()-1;
-        int i=0;
-        while(i<=j){
-            int area= min(nums[i],nums[j])*(j-i);
-            maxi=max(area,maxi);
-            if(nums[i]<nums[j]){
-                i++;
+    int maxArea(vector<int>& height) {
+        int n = height.size();
+        int l = 0;
+        int r = n-1;
+        long long maxi = 0;
+        while(l<r){
+            long long curr = min(height[l],height[r])*(r-l);
+            maxi = max(maxi,curr);
+            if(height[l] < height[r]){
+                l++;
             }
             else{
-                j--;
+                r--;
             }
-
         }
         return maxi;
     }
