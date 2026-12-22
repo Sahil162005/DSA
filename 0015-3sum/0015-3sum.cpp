@@ -1,39 +1,37 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
+        int n = nums.size();
         vector<vector<int>>arr;
-        int n=nums.size();
         sort(nums.begin(),nums.end());
-        int sum;
-        for(int i=0;i<n-2;i++){
-            if(i>0 && nums[i]==nums[i-1]){
-                continue;
-            }
-            int j=i+1;
-            int k=n-1;
-            while(k>j){
-                sum=nums[i]+nums[j]+nums[k];
-                if(sum>0){
-                    k--;
+        for(int i = 0;i<n-2;i++){
+            int l = i+1;
+            int r = n-1;
+            int target = -nums[i];
+            while(l<r){
+                if(nums[l] + nums[r] < target){
+                    l++;
                 }
-                else if(sum<0){
-                    j++;
+                else if(nums[l] + nums[r] > target){
+                    r--;
                 }
                 else{
-                    arr.push_back({nums[i],nums[j],nums[k]});
-                    j++;
-                    k--;
-                    while(nums[j]==nums[j-1] && j<k){
-                        j++;
-                    }
-                    while(nums[k]==nums[k+1] && k>j){
-                        k--;
-                    }
+                  vector<int>temp = {nums[i],nums[l],nums[r]};
+                  if(arr.empty()){
+                    arr.push_back(temp);
+                  }
+                  if(!arr.empty() && temp!=arr.back()){
+                    arr.push_back(temp);
+                  }
+                  
+                    l++;
+                    r--;
                 }
-
+            }
+            while(nums[i]==nums[i+1] && i < n-2){
+                i++;
             }
         }
         return arr;
-        
     }
 };
