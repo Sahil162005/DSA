@@ -1,30 +1,34 @@
-class Solution:
-    def threeSum(self, nums: list[int]) -> list[list[int]]:
+class Solution(object):
+    def threeSum(self, nums):
         arr = []
+        n = len(nums)
         nums.sort()
-        for i in range (len(nums)-2):
-            if (i>0 and nums[i]==nums[i-1]):
-                continue
-            
-            j = i+1
-            k = len(nums)-1
-            while(j<k):
-                target = nums[i]+nums[j]+nums[k]
-                if(target > 0):
-                    k-=1
-                elif(target < 0):
-                    j+=1
-                else:
-                     arr.append([nums[i],nums[j],nums[k]])
+        for i in range(0,n-2):
+            if i > 0 and nums[i] == nums[i - 1]:
+              continue
+            l = i+1
+            r = n-1
+            target = - nums[i]
+            while (l<r):
+                if(nums[l]+nums[r] < target):
+                    l+=1
                 
-                     while(j<k and nums[j] == nums[j+1]):
-                         j+=1
-                     while(j<k and nums[k]==nums[k-1]):
-                         k-=1
-                     j+=1
-                     k-=1
+                elif(nums[l]+nums[r] > target):
+                    r-=1
+                
+                else:
+                    temp = [nums[i],nums[l],nums[r]]
+                    arr.append(temp)
+                    l+=1
+                    r-=1
 
-        return arr
+                    while(l < r and nums[l]==nums[l-1]):
+                        l+=1
+                    
+                    while(r > l and nums[r]==nums[r+1]):
+                        r-=1
             
+     
+        return arr
 
         
