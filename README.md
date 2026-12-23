@@ -264,6 +264,7 @@
 | [0189-rotate-array](https://github.com/Sahil162005/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Sahil162005/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Sahil162005/DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Sahil162005/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/Sahil162005/DSA/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/Sahil162005/DSA/tree/master/0541-reverse-string-ii) |
 | [0881-boats-to-save-people](https://github.com/Sahil162005/DSA/tree/master/0881-boats-to-save-people) |
@@ -451,6 +452,7 @@
 | [0242-valid-anagram](https://github.com/Sahil162005/DSA/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/Sahil162005/DSA/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/Sahil162005/DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Sahil162005/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0402-remove-k-digits](https://github.com/Sahil162005/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sahil162005/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/Sahil162005/DSA/tree/master/0516-longest-palindromic-subsequence) |
