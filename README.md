@@ -281,6 +281,7 @@
 | [1768-merge-strings-alternately](https://github.com/Sahil162005/DSA/tree/master/1768-merge-strings-alternately) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/Sahil162005/DSA/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Sahil162005/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [2938-separate-black-and-white-balls](https://github.com/Sahil162005/DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Greedy
 |  |
 | ------- |
@@ -307,6 +308,7 @@
 | [2405-optimal-partition-of-string](https://github.com/Sahil162005/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Sahil162005/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/Sahil162005/DSA/tree/master/2616-maximal-score-after-applying-k-operations) |
+| [2938-separate-black-and-white-balls](https://github.com/Sahil162005/DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -481,6 +483,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Sahil162005/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2390-removing-stars-from-a-string](https://github.com/Sahil162005/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2405-optimal-partition-of-string](https://github.com/Sahil162005/DSA/tree/master/2405-optimal-partition-of-string) |
+| [2938-separate-black-and-white-balls](https://github.com/Sahil162005/DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Sorting
 |  |
 | ------- |
