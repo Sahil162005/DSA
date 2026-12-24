@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sahil162005/DSA/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/Sahil162005/DSA/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/Sahil162005/DSA/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Sahil162005/DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Sahil162005/DSA/tree/master/0066-plus-one) |
