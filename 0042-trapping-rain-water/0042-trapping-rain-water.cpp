@@ -1,28 +1,25 @@
 class Solution {
 public:
-    int trap(vector<int>& arr) {
-        int n=arr.size();
-        int lmax=0,rmax=0,l=0,r=n-1,total=0;
-        while(l<r){
-            if(arr[l]<=arr[r]){
-                if(lmax>arr[l]){
-                    total+=lmax-arr[l];
-                }
-                else{
-                    lmax=arr[l];
-                }
-                l=l+1;
+    int trap(vector<int>& height) {
+        int n = height.size();
+        int lmax = 0;
+        int rmax = 0;
+        int l = 0;
+        int r = n-1;
+        int cnt = 0;
+        while(l<=r){
+            if(lmax<=rmax){
+                lmax= max(lmax,height[l]);
+                cnt+= lmax - height[l];
+                l++;
             }
             else{
-                if(rmax>arr[r]){
-                    total+=rmax-arr[r];
-                }
-                else{
-                    rmax=arr[r];
-                }
-                r=r-1;
+                rmax = max(rmax,height[r]);
+                cnt+=rmax - height[r];
+                r--;
             }
+
         }
-       return total;
+        return cnt;
     }
 };
