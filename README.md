@@ -9,6 +9,7 @@
 | [0048-rotate-image](https://github.com/Sahil162005/DSA/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Sahil162005/DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Sahil162005/DSA/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Sahil162005/DSA/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sahil162005/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Sahil162005/DSA/tree/master/0189-rotate-array) |
@@ -462,6 +463,7 @@
 | [0014-longest-common-prefix](https://github.com/Sahil162005/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sahil162005/DSA/tree/master/0020-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Sahil162005/DSA/tree/master/0044-wildcard-matching) |
+| [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Sahil162005/DSA/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Sahil162005/DSA/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Sahil162005/DSA/tree/master/0091-decode-ways) |
@@ -598,6 +600,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sahil162005/DSA/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/Sahil162005/DSA/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/Sahil162005/DSA/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Sahil162005/DSA/tree/master/1441-build-an-array-with-stack-operations) |
@@ -797,6 +800,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/Sahil162005/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/Sahil162005/DSA/tree/master/0645-set-mismatch) |
 ## Counting Sort
