@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sahil162005/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Sahil162005/DSA/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/Sahil162005/DSA/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/Sahil162005/DSA/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Sahil162005/DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Sahil162005/DSA/tree/master/0066-plus-one) |
@@ -464,6 +465,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Sahil162005/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/Sahil162005/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sahil162005/DSA/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Sahil162005/DSA/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/Sahil162005/DSA/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Sahil162005/DSA/tree/master/0072-edit-distance) |
@@ -601,6 +603,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Sahil162005/DSA/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Sahil162005/DSA/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Sahil162005/DSA/tree/master/0067-add-binary) |
 | [0735-asteroid-collision](https://github.com/Sahil162005/DSA/tree/master/0735-asteroid-collision) |
