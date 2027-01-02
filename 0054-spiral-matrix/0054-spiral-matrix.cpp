@@ -1,36 +1,39 @@
 class Solution {
 public:
     vector<int> spiralOrder(vector<vector<int>>& matrix) {
+        int m = matrix.size();
+        int n = matrix[0].size();
+        int rowstart = 0;
+        int rowend = m-1;
+        int colstart = 0;
+        int colend = n-1;
         vector<int>arr;
-        int m=matrix.size();
-        int n=matrix[0].size();
-        int firstcol=0;
-        int firstrow=0;
-        int lastcol=n-1;
-        int lastrow=m-1;
-        while(firstrow <= lastrow && firstcol <= lastcol){
-            for(int i=firstcol;i<=lastcol;i++){
-                arr.push_back(matrix[firstrow][i]);
+        while(rowstart<=rowend && colstart<=colend){
+            // left
+            for(int i =colstart;i<=colend;i++ ){
+                arr.push_back(matrix[rowstart][i]);
             }
-            firstrow++;
-            for(int i=firstrow;i<=lastrow;i++){
-                arr.push_back(matrix[i][lastcol]);
+            rowstart++;
+            //down
+            for(int i = rowstart;i<=rowend;i++){
+                arr.push_back(matrix[i][colend]);
             }
-            lastcol--;
-            if(firstrow<=lastrow){
-            for(int i=lastcol;i>=firstcol;i--){
-                arr.push_back(matrix[lastrow][i]);
+            colend--;
+            //right
+            if(rowstart<=rowend){
+            for(int i = colend;i>=colstart;i--){
+                arr.push_back(matrix[rowend][i]);
             }
+            rowend--;
             }
-            lastrow--;
-            if(firstcol<=lastcol){
-            for(int i=lastrow;i>=firstrow;i--){
-                arr.push_back(matrix[i][firstcol]);
+            //up
+            if(colstart<=colend){
+            for(int i =rowend;i>=rowstart;i--){
+                arr.push_back(matrix[i][colstart]);
             }
+            colstart++;
             }
-            firstcol++;
         }
         return arr;
-
     }
 };
